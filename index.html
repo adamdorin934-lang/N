@@ -1,4 +1,4 @@
-<!doctype html><html lang=sk><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>NOX Ateliér 31</title>
+<!doctype html><html lang=sk><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>NOX Ateliér 32</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#101324;color:#f6f3ff;font: bold 14px 'Courier New',monospace;--g:#ffd764;--b:#7088cc;--d:#090e22}button,select{cursor:pointer;color:#d9e3ff;font:inherit;font-weight:900;text-transform:uppercase;background:linear-gradient(#374984,#243260);border:2px solid #060b20;box-shadow:inset 1px 2px #637dc2,inset -2px -3px #162047,0 2px #03071a;padding:10px 12px;min-height:38px}button:hover,select:hover{filter:brightness(1.23)}button:active{transform:translateY(2px)}button.on{color:var(--g);outline:2px solid var(--g);outline-offset:-3px;background:#1e2c57}button.gold{background:linear-gradient(#ffe69a,#f3bc47);color:#271c23;box-shadow:inset 2px 2px #fff0c1,inset -2px -3px #bc7c30,0 2px #050818}header,.row,nav{display:flex;align-items:center;gap:8px}header{height:74px;padding:0 3vw;background:linear-gradient(#212944,#12172b);border-bottom:4px solid #080b19;box-shadow:0 2px #56648a;position:relative;z-index:1;justify-content:space-between}h1,h2{font:1000 26px 'Courier New';letter-spacing:1px;margin:0;text-shadow:2px 3px #060820;color:#fff4d6;-webkit-text-stroke:.6px}h1 b,output,strong{color:var(--g)}header button{min-width:120px}main{position:relative;height:calc(100dvh - 74px);min-height:638px;display:grid;grid-template-columns:106px 1fr clamp(400px,35vw,550px);padding:24px 3vw;gap:16px;overflow:hidden}canvas{image-rendering:pixelated}#sky,#view{position:absolute;width:100%;height:100%;inset:0}aside,section,article{position:relative}aside{align-self:center;display:grid;gap:13px;text-align:center}aside button,.hair{padding:0 0 5px;background:#151e40}aside canvas,.hair canvas{display:block;width:100%}article,.frame{background:linear-gradient(#182342,#090e21);border:3px solid #070b1a;box-shadow:inset 0 0 0 2px #5268a5,inset 0 0 0 5px #10172c,0 3px 0 #07091a}article{padding:22px;align-self:center;max-height:100%;overflow:auto;scrollbar-color:#586b9b #11162a}section{display:flex;flex-direction:column;min-width:0}#space{flex:1;position:relative}#view{touch-action:none;cursor:grab}#view:active{cursor:grabbing}.frame{padding:10px;justify-content:center;align-self:center;max-width:100%}small,label{color:#a7b6dc;font-size:13px;text-transform:uppercase}label{display:flex;justify-content:space-between;align-items:center;margin:15px 0 6px}.row>*{flex:1;min-width:0}.row button{padding:9px 5px}.hair canvas{background:#242f58}.hair{padding:0!important}.colors{display:flex;gap:6px;flex-wrap:wrap}.colors button,input[type=color]{height:32px;min-height:0;width:34px;padding:0;border:2px solid #060c23;box-shadow:inset 2px 2px #ffffff38,inset -2px -2px #0003}.colors button.on{outline-offset:1px}hr{border:0;border-bottom:1px solid #384873;border-top:2px solid #060c1c;margin:15px 0}input[type=range]{width:100%;margin:4px 0;appearance:none;background:#060b1e;height:9px;border:1px solid #3e5285;cursor:pointer}input::-webkit-slider-thumb{appearance:none;background:var(--g);width:13px;height:18px;border:2px solid #141630;box-shadow:inset -2px -2px #bc7d31}#angle{width:min(14vw,200px)}#deg{text-align:center;min-width:43px}#msg{position:absolute;top:5%;left:50%;transform:translateX(-50%);background:#101833;padding:10px;color:var(--g);pointer-events:none;white-space:nowrap}#msg:empty{display:none}.badge{color:#8ef0c2;font-size:12px;letter-spacing:1px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:7px}#graph{width:100%;height:56px;background:#090e21}#hint{text-align:center;padding-top:10px;text-shadow:1px 2px #000;color:#ced9f3}option{background:#192348}button{font-size:13px}
 @media(max-width:930px){main{grid-template-columns:76px 1fr 350px;gap:6px;padding:12px}article{padding:15px}.frame{gap:3px;padding:7px}.frame button{padding:6px}header button{min-width:0}}
@@ -45,7 +45,7 @@ button:hover{filter:brightness(1.16)}button:focus-visible{outline:2px solid #aaf
 @media(max-width:600px){#homeBtn25{padding:3px 6px;font-size:14px}header button,header nav button{font-size:10px;padding:4px 2px}header nav{gap:2px}#home25 .menu25 button{font-size:11px}.edition25{letter-spacing:1px}#home25 .cast25 button{font-size:10px}.cast25{gap:3%}}
 @media(max-height:550px){#home25{width:min(96vw,790px);padding:14px}.cast25{float:left;width:48%;margin:12px 0}.menu25{margin:12px 0 0 auto;width:48%}.brand25{font-size:42px}#home25 details{clear:both}.menu25 button{font-size:10px}}
 </style><dialog id=home25 aria-label="Hlavné menu">
-<div class=edition25>✦　PIXEL ATELIÉR　/　31　✦</div>
+<div class=edition25>✦　PIXEL ATELIÉR　/　32　✦</div>
 <div class=brand25>NOX</div>
 <div class=cast25></div>
 <button id=resume25 style="width:100%;margin-bottom:8px" onclick="home25.close();if(live&&paused)pauseSim()">Pokračovať</button><div class=menu25>
@@ -78,7 +78,7 @@ aside{display:none;position:absolute;top:54px;bottom:0;left:0;width:min(342px,93
 }
 @media(max-height:520px) and (orientation:landscape) and (max-width:930px){
 #canvas{height:100%}#quick,.viewtools{display:grid;bottom:4px;left:6px;right:auto}.viewtools{left:auto;right:6px}#quick button,.viewtools button{min-height:31px;padding:4px 8px}.hud{display:none}}
-&lt;/style&gt;&lt;style&gt;header,aside,.hudbox{background:#20182e!important}body,button,select{color:#ffe7c0}button,select{background:#372844;border-color:#78536a}h2{color:#ffcb93}input{accent-color:#ffb985}button:hover{background:#5b3657}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;header&gt;&lt;div class="brand"&gt;&lt;div class="logo"&gt;◈&lt;/div&gt;&lt;div&gt;&lt;h1&gt;NOX 3D&lt;/h1&gt;&lt;small&gt;ATELIÉR 31  /  PHYSICS LAB&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class="actions"&gt;&lt;button class="switchpanel" id="panel"&gt;☰&lt;/button&gt;&lt;button id="pause"&gt;⏸ Pauza&lt;/button&gt;&lt;button id="reset"&gt;↺ Reset&lt;/button&gt;&lt;/div&gt;&lt;/header&gt;
+&lt;/style&gt;&lt;style&gt;header,aside,.hudbox{background:#20182e!important}body,button,select{color:#ffe7c0}button,select{background:#372844;border-color:#78536a}h2{color:#ffcb93}input{accent-color:#ffb985}button:hover{background:#5b3657}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;header&gt;&lt;div class="brand"&gt;&lt;div class="logo"&gt;◈&lt;/div&gt;&lt;div&gt;&lt;h1&gt;NOX 3D&lt;/h1&gt;&lt;small&gt;ATELIÉR 32  /  PHYSICS LAB&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class="actions"&gt;&lt;button class="switchpanel" id="panel"&gt;☰&lt;/button&gt;&lt;button id="pause"&gt;⏸ Pauza&lt;/button&gt;&lt;button id="reset"&gt;↺ Reset&lt;/button&gt;&lt;/div&gt;&lt;/header&gt;
 &lt;div class="layout"&gt;&lt;aside id="side"&gt;&lt;h2&gt;Postava · podľa predlohy&lt;/h2&gt;&lt;div class="picks"&gt;&lt;button id="cut0"&gt;01 · Plnší&lt;/button&gt;&lt;button id="cut1"&gt;02 · Jemný&lt;/button&gt;&lt;button id="cut2"&gt;03 · Oblý&lt;/button&gt;&lt;button id="cut3"&gt;04 · Širší&lt;/button&gt;&lt;/div&gt;&lt;div class="slider"&gt;&lt;label for="gravityCut"&gt;Pokles tkanív &lt;output id="sagV"&gt;70 %&lt;/output&gt;&lt;/label&gt;&lt;input id="gravityCut" type="range" min="0" max="100" value="70"&gt;&lt;/div&gt;&lt;div id="shapeBox"&gt;&lt;/div&gt;&lt;button id="natural"&gt;Obnoviť proporcie&lt;/button&gt;&lt;h2&gt;Účes&lt;/h2&gt;&lt;select id="locks" aria-label="Účes"&gt;&lt;option value="1"&gt;Dlhé vlny&lt;/option&gt;&lt;option value=".55"&gt;Mikádo&lt;/option&gt;&lt;option value="0"&gt;Bez vlasov&lt;/option&gt;&lt;/select&gt;&lt;select id="tone" aria-label="Farba vlasov"&gt;&lt;option value="#6d3826"&gt;Gaštanová&lt;/option&gt;&lt;option value="#302331"&gt;Havrania&lt;/option&gt;&lt;option value="#c18b50"&gt;Medová&lt;/option&gt;&lt;option value="#9d4227"&gt;Medená&lt;/option&gt;&lt;/select&gt;&lt;h2&gt;Pohyb tkanív&lt;/h2&gt;&lt;select id="response"&gt;&lt;option value="flight"&gt;MHC · 3D pruženie&lt;/option&gt;&lt;option value="water"&gt;Vodné balóny&lt;/option&gt;&lt;option value="classic"&gt;Klasická fyzika V6&lt;/option&gt;&lt;/select&gt;&lt;div id="flightBox"&gt;&lt;select aria-label="Krivka" id="curve"&gt;&lt;option value="56"&gt;Plynulý pokles · A56&lt;/option&gt;&lt;option value="45"&gt;Prudký odraz · A45&lt;/option&gt;&lt;option value="69"&gt;Skorší pokles · A69&lt;/option&gt;&lt;/select&gt;&lt;div class="slider"&gt;&lt;label for="mixF"&gt;Sila krivky &lt;output id="pct"&gt;90 %&lt;/output&gt;&lt;/label&gt;&lt;input id="mixF" type="range" min="0" max="150" value="90"&gt;&lt;/div&gt;&lt;div class="info"&gt;Rozkývaj postavu alebo použi jeden impulz. Krivka sa prispôsobí veľkosti hrudníka.&lt;/div&gt;&lt;/div&gt;&lt;h2&gt;Prostredie&lt;/h2&gt;&lt;select id="sky"&gt;&lt;option&gt;Polárna žiara&lt;/option&gt;&lt;option&gt;Úsvit&lt;/option&gt;&lt;option&gt;Poludnie&lt;/option&gt;&lt;option&gt;Štúdio&lt;/option&gt;&lt;/select&gt;&lt;label class="row"&gt;Letecká kombinéza&lt;input id="uniform" type="checkbox" checked&gt;&lt;/label&gt;&lt;div id="waveControls"&gt;&lt;/div&gt;
 &lt;h2&gt;Opora tkanív&lt;/h2&gt;&lt;div id="supportBox"&gt;&lt;/div&gt;&lt;div class="info"&gt;Pri 0 % pohyb neobmedzuje vonkajšia opora.&lt;/div&gt;&lt;h2&gt;Poloha rúk&lt;/h2&gt;&lt;select id="pose"&gt;&lt;option value="custom"&gt;Vlastná poloha&lt;/option&gt;&lt;option value="ease"&gt;Uvoľnené ruky&lt;/option&gt;&lt;option value="a"&gt;A-póza&lt;/option&gt;&lt;option value="t"&gt;T-póza&lt;/option&gt;&lt;option value="wave"&gt;Zdvih ľavej ruky&lt;/option&gt;&lt;option value="run"&gt;Beh&lt;/option&gt;&lt;/select&gt;
 &lt;label class="row"&gt;Zotrvačnosť rúk&lt;input type="checkbox" id="swing" checked&gt;&lt;/label&gt;
@@ -4143,7 +4143,7 @@ three/build/three.module.js:
    *)
 */
 &lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
-</div><header><button id=homeBtn25 aria-label="Hlavné menu" onclick="lobby25()">☰</button><h1><b>☾</b> NOX <span>ATELIÉR 31</span></h1><nav><button id=edit>✎ Editor</button><button id=sim>▶ Simulácia</button><button id=game>★ Hra</button><button id=tales onclick="openCloset()">Šatník</button></nav><span class=badge id=status>● OFFLINE</span><button id=sound title="Zvukové efekty">♪</button><button id=save class=gold>▣ Uložiť</button></header>
+</div><header><button id=homeBtn25 aria-label="Hlavné menu" onclick="lobby25()">☰</button><h1><b>☾</b> NOX <span>ATELIÉR 32</span></h1><nav><button id=edit>✎ Editor</button><button id=sim>▶ Simulácia</button><button id=game>★ Hra</button><button id=tales onclick="openCloset()">Šatník</button></nav><span class=badge id=status>● OFFLINE</span><button id=sound title="Zvukové efekty">♪</button><button id=save class=gold>▣ Uložiť</button></header>
 <main><canvas id=sky></canvas><aside id=crew></aside><section><div id=space><div id=tools><button id=mixer18>♫ Zvuky</button><button onclick="camera(0)">Celok</button><button onclick="camera(1)">Tvár</button><button onclick="camera(2)">Pás</button><button onclick="snapshot()" title="Uložiť scénu ako PNG">PNG</button><button id=expand onclick="expandView()" title="Skryť panely">⛶</button></div><canvas id=view></canvas><canvas id=lane width=640 height=84 aria-label="Rytmus"></canvas><div id=bar20></div><div hidden id=heat></div><div id=msg></div></div><nav class=frame><button id=left title="Otočiť doľava">◀</button><input id=angle type=range min=0 max=360 value=0 aria-label=Uhol><output id=deg>0°</output><button id=right title="Otočiť doprava">▶</button><button id=auto title="Automaticky otáčať">↻</button><button id=zoom title="Priblíženie">1×</button></nav><small id=hint>Ťahaj do strán pre otočenie • Koliesko pre zoom</small></section><article id=panel></article></main>
 <dialog id=soundbox><button style="float:right" onclick="this.parentNode.close()">✕ Zavrieť</button><h2>Zvuky • 18+</h2><select id=track18 aria-label="Nahrávka"><option value=0>01　Vzdych • 3 s</option><option value=1>02　Kolekcia • 74 s</option><option value=2>03　Hlas • 17 s</option><option value=3>04　Dych • 47 s</option></select><div class=row><button id=toggle18>Prehrať</button><button id=loop18>Opakovať</button></div><output id=time18></output><input type=range id=scrub18 max=1000 value=0 aria-label="Pozícia"><label for=vol18>Hlasitosť nahrávky</label><input id=vol18 type=range value=55><div class=row><button id=sync18>Mimika</button><button id=auto18>Pri pohybe</button></div><meter id=level18 min=0 max=1></meter><small>Pri pohybe zapne krátku ukážku. V simulácii sa hlas mení po 2,7 s, 16 s a 30 s aktivity. Ručná voľba nahrávky vypne automatiku. Počas prehrávania ju zastavíš tlačidlom ♫ Stop nad scénou.</small></dialog><script>
 'use strict';
@@ -4208,44 +4208,91 @@ function fabric23(b,u,y,t,lower,v){
 }
 people.forEach((b,i)=>Object.assign(b,sets23[[9,18,4,50][i]],{style:[3,4,1,2][i],jaw:[36,58,43,65][i],eyespace:[42,60,54,46][i],iris:[47,66,56,41][i],freckles:[0,36,22,55][i],ear:1,pin:[0,1,0,2][i],hair:['#281934','#673449','#e5a84e','#972e48'][i],streak:['#975ec0','#f3919a','#ffe8a4','#ff8761'][i],lip:['#88356a','#b13d58','#bf5352','#98234a'][i],length:[93,76,45,65][i]}))
 
-const opts24={curve27:62,volume27:65,round27:64,arch27:55,flow26:55,gloss26:55,part26:50,fly26:46,noTop:false,noBottom:false,noFeet:false,noAcc:false,armLen:50,armSize:50,calfSize:50,footLen:50,depth24:50,spacing24:50,bustY:50,chin24:50,lash24:50,tilt24:50,brow24:50,mark24:0,split24:false,eye24:'#63c8c0',jewel24:'#ffd08c',gem24:1,band24:0,braid24:0,fringe24:50,curl24:50,dye24:0,ends24:'#f898ae',skirt24:50,flare24:50,neck24:50,scale24:50,cut24:0,ankle24:0};
+const opts24={palm32:50,open32:58,curl32:17,cut32:0,curve27:62,volume27:65,round27:64,arch27:55,flow26:55,gloss26:55,part26:50,fly26:46,noTop:false,noBottom:false,noFeet:false,noAcc:false,armLen:50,armSize:50,calfSize:50,footLen:50,depth24:50,spacing24:50,bustY:50,chin24:50,lash24:50,tilt24:50,brow24:50,mark24:0,split24:false,eye24:'#63c8c0',jewel24:'#ffd08c',gem24:1,band24:0,braid24:0,fringe24:50,curl24:50,dye24:0,ends24:'#f898ae',skirt24:50,flare24:50,neck24:50,scale24:50,cut24:0,ankle24:0};
 people.forEach((b,i)=>Object.assign(b,opts24,{tilt24:[78,54,30,66][i],braid24:[0,0,2,3][i],brow24:[75,56,41,26][i],dye24:[71,52,30,55][i],ends24:["#904eaa","#d57676","#cc7431","#fc685f"][i]}))
 
 const baseData=JSON.parse(JSON.stringify(people));let night=false,soundOn=true,ac,tilt=false,origin=null,tx=0,ty=0,timeout,lastShake=0,side=0;
 
-try{let a=JSON.parse(localStorage.noxAtelier31||localStorage.noxAtelier30||localStorage.noxAtelier29||localStorage.noxAtelier28||localStorage.noxAtelier27||localStorage.noxAtelier26||localStorage.noxAtelier25||localStorage.noxAtelier24||localStorage.noxAtelier23||localStorage.noxAir22||localStorage.noxAir21||localStorage.noxPulse20||localStorage.noxPulse19||localStorage.noxStudio18||localStorage.noxMotion17);if(a&&a.people.length===4){people.forEach((b,i)=>Object.assign(b,a.people[i],{look23:a.people[i].look23??0}));scene=a.scene===4?0:a.scene??(a.night?1:0);speed=a.speed??1;roomColor=a.roomColor??0;profile=!!a.profile;deck=a.deck??-1;idx=a.idx;night=a.night;soundOn=a.soundOn}}catch{}
+try{let a=JSON.parse(localStorage.noxAtelier32||localStorage.noxAtelier31||localStorage.noxAtelier30||localStorage.noxAtelier29||localStorage.noxAtelier28||localStorage.noxAtelier27||localStorage.noxAtelier26||localStorage.noxAtelier25||localStorage.noxAtelier24||localStorage.noxAtelier23||localStorage.noxAir22||localStorage.noxAir21||localStorage.noxPulse20||localStorage.noxPulse19||localStorage.noxStudio18||localStorage.noxMotion17);if(a&&a.people.length===4){people.forEach((b,i)=>Object.assign(b,a.people[i],{look23:a.people[i].look23??0}));scene=a.scene===4?0:a.scene??(a.night?1:0);speed=a.speed??1;roomColor=a.roomColor??0;profile=!!a.profile;deck=a.deck??-1;idx=a.idx;night=a.night;soundOn=a.soundOn}}catch{}
 let p=people[idx],tab=2,live=false,yaw=0,spin=false,scale=1,paused=false,mode=0,phase=0,clock=0,pulse=0,randomTime=0,force=0,drag=null,tm;frames=p.frames;
-const defaults={support:0,inertia:38,wind29:40,hover:45,local:100,fabricMotion:55,react:65,fade:36,voiceVol:80,tempo:50,period:45,link:70,drive:65,dragging:75,touch:65,returnSpeed:52,friction:37,chest:65,rear:65,locks:65,swing:55,sensitivity:55,volume:55,mass:55,spring:55,damp:42,power:65,speed:45,time:100},cfg={...defaults};
-try{Object.assign(cfg,JSON.parse(localStorage.noxAtelier31||localStorage.noxAtelier30||localStorage.noxAtelier29||localStorage.noxAtelier28||localStorage.noxAtelier27||localStorage.noxAtelier26||localStorage.noxAtelier25||localStorage.noxAtelier24||localStorage.noxAtelier23||localStorage.noxAir22||localStorage.noxAir21||localStorage.noxPulse20||localStorage.noxPulse19||localStorage.noxStudio18||localStorage.noxMotion17).cfg)}catch{}
+const defaults={tap32:70,sync32:62,support:0,inertia:38,wind29:40,hover:45,local:100,fabricMotion:55,react:65,fade:36,voiceVol:80,tempo:50,period:45,link:70,drive:65,dragging:75,touch:65,returnSpeed:52,friction:37,chest:65,rear:65,locks:65,swing:55,sensitivity:55,volume:55,mass:55,spring:55,damp:42,power:65,speed:45,time:100},cfg={...defaults};
+try{Object.assign(cfg,JSON.parse(localStorage.noxAtelier32||localStorage.noxAtelier31||localStorage.noxAtelier30||localStorage.noxAtelier29||localStorage.noxAtelier28||localStorage.noxAtelier27||localStorage.noxAtelier26||localStorage.noxAtelier25||localStorage.noxAtelier24||localStorage.noxAtelier23||localStorage.noxAir22||localStorage.noxAir21||localStorage.noxPulse20||localStorage.noxPulse19||localStorage.noxStudio18||localStorage.noxMotion17).cfg)}catch{}
 function fx(bump=false){
  if(!soundOn||!window.AudioContext)return;
  try{ac??=new AudioContext();if(ac.state==='suspended')ac.resume();let t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type=bump?'sine':'triangle';o.frequency.setValueAtTime(bump?175:900,t);o.frequency.exponentialRampToValueAtTime(bump?43:375,t+(bump?.18:.05));g.gain.setValueAtTime(cfg.volume*(bump?.003:.00085),t);g.gain.exponentialRampToValueAtTime(.00001,t+(bump?.28:.08));o.connect(g).connect(ac.destination);o.start();o.stop(t+.31)}catch{}
 }
 document.addEventListener('click',e=>{if(e.target.closest('button'))fx()});
 $('sound').onclick=()=>{soundOn=!soundOn;if(!soundOn){quiet();player18.pause();auto18=false;paint18()}ui();say(soundOn?'Zvuk zapnutý':'Zvuk vypnutý')};
-function calibrate(){mx=my=wx=wy=tx=ty=gX=gY=0;lastGravity=null;origin=null}
+let energy32=0,tempo32=1,beat32=-1e5,last32=-1e5,shake32=0,gravity32=null,time32=0;
+function pulse32(power=1){
+ let t=performance.now(),d=t-beat32;
+ if(d>135){if(d<1500)tempo32+=(cl(510/d,.65,1.6)-tempo32)*.42;else tempo32=1;beat32=t}
+ energy32=cl(energy32+power*.6,0,1)
+}
+function side32(x,y){
+ let sx=cl(2*x/view.width-1,-1,1),sy=cl(2*y/view.height-1,-1,1),k=cfg.tap32*.01;
+ if(!k)return;
+ if(lateral())[sx,sy]=[-sy,sx];
+ nodes[1].v=cl(nodes[1].v-sx*235*k,-215,215);
+ nodes[0].v=cl(nodes[0].v-(155+sy*105)*k,-285,285);
+ pulse=.18;feel(.064*k);pulse32(k);active19();fx(true)
+}
+function sync32(dt){
+ let v=Math.max(Math.hypot(nodes[0].v,nodes[1].v)/170,Math.abs(nodes[5].v)/72,...parts.map(a=>Math.hypot(a.u,a.v)/125));
+ energy32+=(cl(v,0,1)-energy32)*(1-Math.exp(-dt*(v>energy32?16:3.6)));
+ let a=player18,t=performance.now();
+ if(auto18&&phase19>=0&&!a.paused){
+ let rate=cl(.72+tempo32*.18+energy32*.21+(cfg.tempo-50)*.002,.76,1.27);
+ if(Math.abs(rate-a.playbackRate)>.012)a.playbackRate+=(rate-a.playbackRate)*(1-Math.exp(-dt*7))
+ }else if(!auto18&&a.playbackRate!==1)a.playbackRate=1;
+ if(live&&!paused&&!gaming&&energy32>.13&&v>.22&&nodes[0].v*shake32<0&&t-last32>175){
+ last32=t;pulse32(.12);active19();if(soundOn&&cfg.sync32)rustle32(energy32)
+ }
+ shake32=nodes[0].v
+}
+let swish32;
+function rustle32(strength){
+ if(!soundOn||!window.AudioContext||!cfg.sync32)return;
+ try{ac??=new AudioContext();if(ac.state==='suspended')ac.resume();
+ if(!swish32){swish32=ac.createBuffer(1,Math.ceil(ac.sampleRate*.26),ac.sampleRate);let d=swish32.getChannelData(0),v=0;for(let i=0;i<d.length;i++){v=v*.77+.23*(Math.random()*2-1);d[i]=v*S(pi*i/d.length)**2}}
+ let src=ac.createBufferSource(),g=ac.createGain();src.buffer=swish32;src.playbackRate.value=.75+strength*.38+tempo32*.22;g.gain.value=cfg.volume*cfg.sync32*.000059*strength;src.connect(g).connect(ac.destination);src.start()}catch{}
+}
+function calibrate(){mx=my=wx=wy=tx=ty=gX=gY=0;lastGravity=null;origin=null;gravity32=null;time32=0}
+function axis32(x,y){
+ let r=(screen.orientation?.angle??window.orientation??0)*pi/180;
+ return [x*C(r)+y*S(r),y*C(r)-x*S(r)]
+}
 function orient(e){
- if(paused||replay||!tilt||!live||e.beta==null||e.gamma==null)return;
- clearTimeout(timeout);let r=(screen.orientation?.angle||window.orientation||0)*pi/180;
- if(!origin||origin.r!==r){origin={x:e.gamma,y:e.beta,r};say('Náklon aktívny');}
- let x=e.gamma-origin.x,y=e.beta-origin.y;
-if(Math.abs(x)>100||Math.abs(y)>150){calibrate();return}
-x=Math.sign(x)*Math.max(0,Math.abs(x)-1.4);y=Math.sign(y)*Math.max(0,Math.abs(y)-1.4)
-
- tx=cl((x*C(r)+y*S(r))*.009*cfg.sensitivity,-19,19);ty=cl((y*C(r)-x*S(r))*.006*cfg.sensitivity,-12,12)
+ if(paused||replay||!tilt||!live||!Number.isFinite(e.beta)||!Number.isFinite(e.gamma))return;
+ clearTimeout(timeout);time32=performance.now();
+ let a=e.beta*pi/180,b=e.gamma*pi/180,[x,y]=axis32(S(b)*C(a),S(a)),z=C(b)*C(a),r=screen.orientation?.angle??window.orientation??0;
+ if(!origin||r!==origin.r){origin={x,y,z,r,a,b};tx=ty=0;return}
+ let cut=v=>Math.sign(v)*Math.max(0,Math.abs(v)-.018);
+ let dx=x-origin.x,dy=y-origin.y,dz=z-origin.z;
+ if(Math.abs(origin.y)>.62)dy=.45*dy-.75*dz*Math.sign(origin.y);
+ if(Math.abs(origin.x)>.62)dx=.45*dx-.75*dz*Math.sign(origin.x);
+ tx=cl(cut(dx)*cfg.sensitivity*.68,-20,20);ty=cl(cut(dy)*cfg.sensitivity*.55,-16,16)
 }
 function motion(e){
  if(!live||!tilt||paused||replay)return;
-let v=e.acceleration;
-if(!v||v.x==null){let q=e.accelerationIncludingGravity;if(!q||q.x==null)return;let old=lastGravity;lastGravity={x:q.x,y:q.y,z:q.z};if(!old)return;v={x:q.x-old.x,y:q.y-old.y,z:q.z-old.z}}
- if(v.x!=null)clearTimeout(timeout);let a=Math.hypot(v.x||0,v.y||0,v.z||0);
-let r=(screen.orientation?.angle||window.orientation||0)*pi/180,x=(v.x||0)*C(r)+(v.y||0)*S(r),y=(v.y||0)*C(r)-(v.x||0)*S(r);
-let z=v.z||0,t=performance.now(),dt=cl((e.interval||16)*.001,.005,.05),gain=cfg.sensitivity*.01;
-mx=cl(mx+x*dt*gain*3,-6,6);my=cl(my+(y*.7+z)*dt*gain*4,-10,10);
-let rot=e.rotationRate;wx=cl((rot?.gamma||0)*.021,-5,5);wy=cl((rot?.beta||0)*.022,-6,6);
-if(a>1.3||Math.abs(wx)+Math.abs(wy)>1)active19();if(a>1.3&&a<6)feel(dt*a*.022);
-if(a>10-cfg.sensitivity*.08&&t-lastShake>265){lastShake=t;strike(cl(a/11,.4,1.35))}
+ let t=performance.now(),dt=cl((e.interval||16)*.001,.005,.065),gain=cfg.sensitivity*.01,g=e.accelerationIncludingGravity,v=e.acceleration;
+ if(g&&Number.isFinite(g.x)&&Number.isFinite(g.y)){
+ let q=[g.x,g.y,g.z||0];gravity32??=q.slice();let prev=gravity32.slice();
+ for(let i=0;i<3;i++)gravity32[i]+=(q[i]-gravity32[i])*(1-Math.exp(-dt*6));
+ if(!v||!Number.isFinite(v.x))v={x:q[0]-prev[0],y:q[1]-prev[1],z:q[2]-prev[2]};
+ if(!time32||t-time32>600){
+ let [x,y]=axis32(...gravity32);lastGravity??={x,y};tx=cl((x-lastGravity.x)*gain*4,-18,18);ty=cl((y-lastGravity.y)*gain*4,-15,15)
+ }}
+ let rot=e.rotationRate;
+ if(!Number.isFinite(v?.x)&&!Number.isFinite(rot?.beta))return;
+ clearTimeout(timeout);let [x,y]=axis32(v?.x||0,v?.y||0),z=v?.z||0,a=Math.hypot(x,y,z),[u,w]=axis32(rot?.gamma||0,rot?.beta||0);
+ let smooth=1-Math.exp(-dt*16);
+ wx+=(cl(u*.048*gain,-6,6)-wx)*smooth;wy+=(cl(w*.048*gain,-6,6)-wy)*smooth;
+ if(a>.45){mx=cl(mx+x*dt*gain*7,-9,9);my=cl(my+(y*.7+z)*dt*gain*8,-11,11)}
+ if(a>1.3||Math.abs(wx)+Math.abs(wy)>1){active19();feel(dt*Math.min(6,a)*.022)}
+ if(a>10-cfg.sensitivity*.072&&t-lastShake>225){lastShake=t;strike(cl(a/11,.4,1.22))}
 }
+
 function off(){tilt=false;calibrate();clearTimeout(timeout);removeEventListener('deviceorientation',orient);removeEventListener('devicemotion',motion)}
 async function sensor(){
  if(tilt){off();ui();return}
@@ -4255,7 +4302,7 @@ async function sensor(){
  let [ok,mok]=await Promise.all([O,M].map(k=>k?.requestPermission?k.requestPermission().catch(()=>'denied'):'granted'));
  if((!O||ok!=='granted')&&(!M||mok!=='granted')||!live)throw Error();
  tilt=true;calibrate();addEventListener('deviceorientation',orient);addEventListener('devicemotion',motion);
- timeout=setTimeout(()=>{if(!origin){off();ui();say('Bez dát zo senzora. Skús HTTPS alebo ťah prstom.')}},4000);ui();say('Podrž telefón v základnej polohe')
+ timeout=setTimeout(()=>{if(!origin&&!lastGravity){off();ui();say('Bez dát zo senzora. Skús HTTPS alebo ťah prstom.')}},4000);ui();say('Podrž telefón v základnej polohe')
  }catch{off();say('Senzor nedostupný. Použi ťah prstom alebo povoľ pohyb.')}
 }
 
@@ -4489,7 +4536,7 @@ clock+=dt;phase+=dt*(.55+cfg.speed*.033)*8;pulse=Math.max(0,pulse-dt);
 if(live&&mode===1&&(randomTime-=dt)<=0){kick(.5+Math.random()*.6);randomTime=.45+Math.random()*1.1;force=Math.random()*12-6}
 let amp=cfg.power*.01,beat=S(phase*pi/4),a=amp*((mode>=2?1:0)+S(pulse*pi/.36)**2),y=mode===3?0:mode===4?-19*Math.max(0,beat):mode===5?-6*Math.abs(beat):-sampleTrack(6,phase)*3,x=mode===3?beat*11:mode===1?force:mode===5?beat*4:sampleTrack(5,phase)*3;
 if(mode===6||mode===7||mode===8){x=mode===7?0:15*beat;y=mode===8?10*S(phase*pi/2):16*C(phase*pi/4)}
-function spring(i,target,k,acc=0){if(i===2||i===3||i===5||i>=7&&i<=10){acc*=1-cfg.support*.009;target*=1-cfg.support*.009;k*=1+cfg.support*.006}let n=nodes[i],w=k*(i===2||i===3||i===5||i>=7?1.18-p.soft22*.0036:1)*Math.sqrt((.5+cfg.spring*.013)/(.55+cfg.mass*.009)),f=(target-n.x)*w*w-2*w*(i===2||i===3||i>=7?.14+cfg.damp*.006:.19+cfg.damp*.009)*n.v+acc;n.v+=f*dt;n.x+=n.v*dt;let limit=[25,22,6,6,12,5,10,4,4,4,4,14,15,16,4,3,6,6][i];if(Math.abs(n.x)>limit){n.x=Math.sign(n.x)*limit;n.v*= -.15}return f}
+function spring(i,target,k,acc=0){if(i===2||i===3||i===5||i>=7&&i<=10){acc*=1-cfg.support*.009;target*=1-cfg.support*.009;k*=1+cfg.support*.006}let n=nodes[i],w=k*(i===2||i===3?1.09-.026*p.bust:i===5||i===9||i===10?1.09-p.butt*.0018:1)*(i===2||i===3||i===5||i>=7?1.18-p.soft22*.0036:1)*Math.sqrt((.5+cfg.spring*.013)/(.55+cfg.mass*.009)),f=(target-n.x)*w*w-2*w*(i===2||i===3||i>=7?.14+cfg.damp*.006:.19+cfg.damp*.009)*n.v+acc;n.v=cl(n.v+f*dt,-450,450);n.x+=n.v*dt;let limit=[25,22,6,6,12,5,10,4,4,4,4,14,15,16,4,3,6,6][i];if(Math.abs(n.x)>limit){n.x=Math.sign(n.x)*limit;n.v*= -.15}return f}
 mx*=.94;my*=.94;wx*=.925;wy*=.925;
 gX+=(tx-gX)*.12;gY+=(ty-gY)*.12;
 let pullX=0,pullY=0;
@@ -4521,7 +4568,26 @@ const ink=col('#171226'),gold=col('#ffd475'),white=col('#fff6e8'),red=col('#de38
 const buffers=new WeakMap;
 function surface(canvas,ctx){let t=buffers.get(canvas);if(!t){let im=ctx.createImageData(canvas.width,canvas.height);t={im,pixels:new Uint32Array(im.data.buffer),depth:new Float32Array(canvas.width*canvas.height)};buffers.set(canvas,t)}t.pixels.fill(0);t.depth.fill(-500);return t}
 const cards26=new Map;
-function draw(canvas,b,portrait=false){
+function show32(){
+ let u=demoTime%14,seq=[2.8,4.2,6,8.6,10.4,11.8],k=seq.findIndex(n=>Math.abs(u-n)<.62);
+ if(k<0)return raster26(sprite,stage32(p,u));
+ let t=(u-seq[k]+.62)/1.24,f=t*t*(3-2*t);
+ raster26(sprite,stage32(p,seq[k]-.64));
+ let buf=buffers.get(sprite),a=buf.pixels.slice(),z=zones.slice();
+ raster26(sprite,stage32(p,seq[k]+.64));
+ let start=k===1||k===4?104:72,end=k===1||k===4?269:132;
+ if(k===0||k===5){start=0;end=280}
+ let line=start+(end-start)*(k>2?1-f:f);
+ for(let x=0;x<204;x++){
+ let edge=line+S(x*.17+u*5)*3+S(x*.08-u*4)*2;
+ for(let y=0;y<288;y++){let i=x+y*204;if(a[i]===buf.pixels[i])continue;
+ if((y>edge)===(k<3)){buf.pixels[i]=a[i];zones[i]=z[i]}
+ if(Math.abs(y-edge)<1.45&&buf.pixels[i]&&f>.04&&f<.96)buf.pixels[i]=col(p.trim,.9)
+ }}
+ sprite.getContext('2d').putImageData(buf.im,0,0)
+}
+
+function draw(canvas,b,portrait=false){if(canvas===sprite&&demo===18&&b===p)return show32();
 if(canvas===sprite)return raster26(canvas,b,portrait);
 let key=[canvas.width,canvas.height,portrait,portrait?0:yaw,bed(),scene,JSON.stringify(b,(k,v)=>k==='frames'||k==='before'?undefined:v)].join('|');
 if(cards26.has(key)){canvas.getContext('2d').putImageData(cards26.get(key),0,0);return}
@@ -4700,7 +4766,7 @@ zone=1;shape([[40,6,6],[55,6,6],[61,12,8]],skin);
 let shW=20+(b.shoulders-50)*.052,torso=[[47,5.8,5.8],[52,7,6.5],[54,14,8],[57,shW,9.3],[61,shW+.6,10.6],[68,18.3,11.3],[75,16.9,10.9],[82,W+.9,9.8,0,arch*.38],[waist-2,W,9.2,0,arch*.68],[waist+1,W+.4,9.5,0,arch*.52]];
 for(let k=1;k<=8;k++){let f=k/8,q=f*f*(3-2*f);torso.push([waist+1+(107+hip-waist-1)*f,W+.4+(H+.7-W)*q+curve*S(pi*f),9.5+q*3.9,0,arch*(.52-.82*q)])}
 torso.push([112+hip,H*.95,12],[116+hip,H*.72,9],[119+hip,4,5]);
-if(bare||custom&&b.noTop&&b.noBottom)shape(torso,skin,(u,v,y,t)=>{if(swim){let a=Math.abs(u),low=99+hip-a*.16;if(y>low||b.one&&y>65||y>=66&&y<79||y>=54&&y<67&&Math.abs(a-11)<1.9)return cloth15(u,y,t,Math.abs(y-low)<1.5||y<66||!b.one&&y>77&&y<79)}
+if(bare||custom&&b.noTop&&b.noBottom)shape(torso,skin,(u,v,y,t)=>{if(swim){let a=Math.abs(u),low=99+hip-a*.16-([2,5,8,11].includes(b.cut32)?6:0);if(y>low||b.one&&y>65&&(b.cut32!==6||a<7||y<78)||y>=66&&y<(b.cut32===7?85:79)||y>=54&&y<67&&![2,8].includes(b.cut32)&&Math.abs(a-(b.cut32===3?6:11))<(b.cut32===7?4:1.9))return cloth15(u,y,t,Math.abs(y-low)<1.5||y<66||!b.one&&y>77&&y<79)}
 if(v>0&&Math.abs(u)<1&&Math.abs(y-94-hip*.4)<1.2)return col(skin,.68);
 if(v<0&&Math.abs(u)<.8&&y>62&&y<92)return col(skin,.89);
 if(v>0&&Math.abs(y-56+Math.abs(u)*.15)<.6&&Math.abs(u)<11)return col(skin,.88)
@@ -4708,7 +4774,7 @@ if(v>0&&Math.abs(y-56+Math.abs(u)*.15)<.6&&Math.abs(u)<11)return col(skin,.88)
 else shape(torso.slice(1),suit,(u,v,y,t)=>{let a=Math.abs(u);if(custom)return fabric23(b,u,y,t,false,v);if(b.outfit===5||b.outfit===6||b.outfit===9){if(v>0&&y<65-Math.abs(u)*.18)return col(b.trim,.9);if(Math.abs(u)<1&&b.outfit===6)return col(b.trim);if(b.outfit===9&&Math.floor(y/5)%2===0)return col(suit,.78);return null}if(b.attire===2){if(v>0&&Math.abs(u)<1.2)return col(b.trim,.9);if(y<60&&Math.abs(u)<9)return col(b.trim);if(Math.floor((y+u)*.3)%5===0)return col(suit,.90);return null}if(b.attire===1){if(v>0&&y<59+Math.abs(u)*.7)return col(skin,t);if(y>waist-2&&y<waist+2)return col(b.trim,.88);return null}if(b.goth&&v>0&&y<waist-3&&y>77&&Math.abs(a-5*Math.abs(S((y-77)*.56)))<1)return col(b.streak);if(y>waist-3&&y<waist+3)return a<4&&v>0?gold:boot;if(v<0)return a<1?col(suit,.8):null;if(y<68-a&&a<10)return white;if(y<72-a*.9&&a<13)return col(suit,.65);if(a<.8)return dark;if(a<2&&Math.round(y)%6<2)return gold});
 for(let s of [-1,1]){
 zone=s<0?2:3;let soft=response(zone),offset19=cl(soft.x+val(zone+5),-7,7),sxMove=offset19*cs*.78,szMove=offset19*sn*.7;
-let j=cl(val(zone)+soft.y,-6,8),round=b.round27*.01,
+let j=cl(val(zone)+soft.y+(canvas===sprite&&demo===19?3.5*S(demoTime*9.4+s*.2):0),-6,8),round=b.round27*.01,
  y=71+j*.86+(50-b.bustY)*.08+(B-12)*.35,
  r=B*(.91+.06*round-cl(j,-5,6)*.008),x=s*(r*.86+(b.spacing24-50)*.051)+sxMove*.84,
  d=(7.1+b.bust*1.1+(b.depth24-50)*.079+(b.volume27-50)*.056+form*2.35)*(1-j*.009),
@@ -4719,7 +4785,7 @@ for(let k=0;k<=14;k++){
  rows27.push([h27,r*(lower?f:.28+.72*f),d*(lower?f:.19+.81*f),x*weight+s*8*(1-weight),6.6+szMove*weight+(1-Math.abs(a))*1.15])
 }
 if(topOff){
-shape(rows27,skin,(u,v,Y,t)=>{if(swim&&Y>y-8+Math.max(0,-s*u)*.43)return cloth15(u,Y,t,Y<y-6+Math.max(0,-s*u)*.43||Y>y+span27-1.6);
+shape(rows27,skin,(u,v,Y,t)=>{if(swim){let line=y-8+(b.cut32===2||b.cut32===8?3:b.cut32===7?-4:b.cut32===3||b.cut32===5?Math.abs(u)*.48:Math.max(0,-s*u)*.43);if(Y>line)return cloth15(u,Y,t,Y<line+1.65||Y>y+span27-1.6)}
 if(swim)return col(skin,t);if(v>0&&(u-s*1.6)**2+(Y-y-1.6)**2<3.1)return col(blend(skin,b.lip,.48),t);
 if(v>0&&Y>y+7)return col(skin,t*.86);
 if(v>0&&(u+2)**2+(Y-y+4)**2<6)return col(skin,1.15)
@@ -4727,17 +4793,20 @@ if(v>0&&(u+2)**2+(Y-y+4)**2<6)return col(skin,1.15)
 
 }else shape(rows27,suit,(u,v,Y,t)=>{let a=u*s;if(custom)return fabric23(b,u+x,Y,t,false,v);if(uni===1&&v>0){if(Y<y-3+u*s*.16)return col('#ffede6',t);if(Y<y-1+u*s*.16)return col(b.trim,t)}
  if(b.outfit===9)return col(suit,Math.floor(Y/5)%2===0?t*.78:t);if(b.outfit===5||b.outfit===6)return col(suit,t);if(Y>y+4)return col(suit,t*.79);if(!b.goth&&Y<y-3&&s===1&&Math.abs(u)<5&&v>0)return Y>y-6&&Math.abs(u)<4?gold:null;if(a<-B*.68)return col(suit,t*.82)});
-zone=s<0?4:5;let rear=response(zone),bounce=cl(rear.y+val(5)*.24+val(zone+5),-5,6);
+zone=s<0?4:5;let rear=response(zone),bounce=cl(rear.y+(canvas===sprite&&demo===20?3.6*S(demoTime*4.7+s*.75):0)+val(5)*.24+val(zone+5),-5,6);
 let D=7.6+b.butt*.103+arch*.48,R=H*.46+b.butt*.037+Math.max(0,bounce)*.09,xx=s*H*.46+rear.x*cs*.8,back=-5+rear.x*sn*.82;
 let rear27=[[91+hip,3,3,xx*.75,-4]];
 for(let k=0;k<=14;k++){let a=k/7-1,f=Math.sqrt(Math.max(.04,1-a*a));rear27.push([108+hip+(a<0?15:13)*a+bounce*(1-a*a),R*f,D*f,xx*(.92+.08*f),back*f-3*(1-f)])}
-shape(rear27,botOff?skin:custom?b.bottom23:suit,swim?(u,v,Y,t)=>Y>98+hip||b.one?cloth15(u+xx,Y,t,!b.one&&Y<100+hip||Y>117+hip):null:undefined);
+shape(rear27,botOff?skin:custom?b.bottom23:suit,swim?(u,v,Y,t)=>Y>98+hip-([2,5,8,11].includes(b.cut32)?6:0)||b.one?cloth15(u+xx,Y,t,!b.one&&Y<100+hip||Y>117+hip):null:undefined);
 let rad=pi/180,i=s<0?0:1,aa=limbs28['arm'+i]*rad+jump*1.35+pressure*.016*stride+stride*val(6)*s*.018,bb=aa+limbs28['bend'+i]*rad,forward=limbs28['front'+i]*rad;
 let armScale=.8+b.armLen*.004,sh=[s*(18+(b.shoulders-50)*.065),60,0],el=[s*(18+(b.shoulders-50)*.065+armScale*24*S(aa)),60+armScale*24*C(aa),-armSwing*.6],hand=[el[0]+s*armScale*23*S(bb)*C(forward)+sway*.22,el[1]+armScale*23*C(bb)*C(forward),el[2]+armScale*23*S(forward)+3-armSwing*.5];if(!portrait)handMarks[8+i]=[cx+hand[0]*cs+hand[2]*sn,cy+hand[1]];
 zone=8+i;let arm=response(zone);if(Math.abs(arm.x)+Math.abs(arm.y)>.01)solve22(sh,el,hand,{x:arm.x*cs,y:arm.y,z:arm.x*sn},[s*4,2,-3]);
 if(canvas===sprite){
  let R=lab29.run;
- if(R&&i===1)solve22(sh,el,hand,{x:R.x+120-cx-hand[0],y:R.y+92-cy-hand[1],z:-hand[2]+9},[9,4,-3]);
+ if(demo===19||demo===20){
+ let front=demo===19,t=demoTime,wave=S(t*(front?9.4:4.7)+s*(front?.2:.75)),toX=s*(front?B*.93:H*.66),toY=front?77+3.5*wave:108+3*wave,toZ=front?15+b.bust*1.1:-12;
+ solve22(sh,el,hand,{x:toX-hand[0],y:toY-hand[1],z:toZ-hand[2]},[s*14,5,0])
+ }else if(R&&i===1)solve22(sh,el,hand,{x:R.x+120-cx-hand[0],y:R.y+92-cy-hand[1],z:-hand[2]+9},[9,4,-3]);
  else if(live&&!gaming&&cfg.inertia&&!grabbed[zone]){let u=cfg.inertia*.01;solve22(sh,el,hand,{x:u*nodes[6].x*cs,y:u*nodes[15].x,z:u*nodes[6].x*sn},[s*4,2,-3])}
  lab29.rig[i]=[sh,el,hand].map(project29);handMarks[8+i]=lab29.rig[i][2]
 }
@@ -4751,10 +4820,23 @@ if(custom&&!topOff){
  if(custom&&!topOff&&(b.cut24===3||!b.cut24&&[3,4,7].includes(b.top23))){let q=el.map((a,i)=>a*.14+hand[i]*.86);limb(el,q,6,b.top23===7?8:4.7,suit);limb(q,q.map((a,i)=>a*.5+hand[i]*.5),5,4.4,b.trim)}
 if(b.band24&&(b.band24===3||b.band24===i+1)){
  let pt24=t=>hand.map((v,j)=>v+(el[j]-v)*t);limb(pt24(.07),pt24(.14),4.4,4.6,b.jewel24)}
-limb(hand,[hand[0]+s*3*S(bb),hand[1]+5*C(bb),hand[2]+3],3.7,3.3,skin);
-let thumb26=[hand[0]-s*2.7*C(bb),hand[1]+2.7*S(bb),hand[2]+2];
- limb(thumb26,[thumb26[0]+s*2*S(bb),thumb26[1]+2*C(bb),thumb26[2]+2],1.6,1.2,skin);
- let tip18=[hand[0]+s*3*S(bb),hand[1]+5*C(bb),hand[2]+6];limb(tip18,tip18.map((v,k)=>k===1?v+1:v),1.3,1,b.nail);if(b.goth&&!bare)limb(hand,hand.map((v,i)=>v*.91+el[i]*.09),3.8,4,'#191324')
+{
+ let v=hand.map((x,j)=>x-el[j]),norm=Math.hypot(...v)||1;v=v.map(x=>x/norm);
+ let h=Math.hypot(v[0],v[1])||1,U=[s*v[1]/h,-s*v[0]/h,0],N=[-v[0]*v[2]/h,-v[1]*v[2]/h,h];
+ let curl=b.curl32*.01,spread=.77+b.open32*.005,sz=.83+b.palm32*.0034;
+ if(M)curl*=1-M.f*.72;
+ let point=(l,u,z)=>hand.map((x,j)=>x+sz*(v[j]*l+U[j]*u+N[j]*z));
+ let mid=point(3,0,.3);limb(hand,mid,2.95*sz,3.35*sz,skin);
+ for(let j=0;j<4;j++){
+ let a=(j-1.5)*1.58,L=[4.3,4.85,4.27,3.33][j],twist=curl*(1+j*.12);
+ let base=point(4.5,a,.4),joint=point(4.5+L*.55*C(twist),a*spread,.4-L*.55*S(twist)),tip=point(4.5+L*(.55*C(twist)+.45*C(twist*1.9)),a*(spread+.15),.53-L*(.55*S(twist)+.45*S(twist*1.9)));
+ limb(mid,base,2.1*sz,1.08*sz,skin);limb(base,joint,1.04*sz,.94*sz,skin);limb(joint,tip,.96*sz,.81*sz,skin);
+ if(curl<.69){let nail=tip.map((x,k)=>x+N[k]*.74);limb(nail,nail.map((x,k)=>x-v[k]*.82),.54,.6,b.nail)}
+ }
+ let thumb=point(3,-3.3,-.2);limb(point(1,-1.7,-.2),thumb,1.66,1.32,skin);limb(thumb,point(5.4,-4.3+curl*2,-1.2-curl),1.31,1,skin);
+}
+
+if(b.goth&&!bare)limb(hand,hand.map((v,i)=>v*.91+el[i]*.09),3.8,4,'#191324')
 
 
 
@@ -4993,22 +5075,22 @@ if(tab===6)s+=emotes28()+demoUI()+row(btn('Plynulé pózy','start(true);autoPose
 s+='<hr>'+row(btn('⚄ Náhodne','randomize()')+btn('▶ Simulovať','start(true)',0,'gold'))
 }else if(gaming){s+=gamePanel()}else{
 s+='<div class=livebar>'+row(btn('↯ Impulz','impulse()',0,'gold')+btn(paused?'▶ Pokračovať':'Ⅱ Pauza','pauseSim()'))+row(btn(tilt?'Gyroskop ✓':'Gyroskop','sensor()',tilt)+btn('Vycentrovať','calibrate()'))+'</div>';s+='<div class="row deck20">'+['Pohyb','Pózy','Zvuk','Fyzika','Štúdio','Lab'].map((l,i)=>btn(l,'paneSwitch20('+i+')',pane20===i)).join('')+'</div>';
-if(pane20===0)s+=panel19()+range('soft22','Poddajnosť tela')+quick()+motionUI();
+if(pane20===0)s+=range('tap32','Ťuknutie do pozadia',true)+range('sensitivity','Citlivosť náklonu',true)+panel19()+range('soft22','Poddajnosť tela')+quick()+motionUI();
 if(pane20===1)s+=emotes28()+quick()+demoUI()+catalog();
 if(pane20===5)s+=labPanel()+row(btn('V9 · Pôvodná figurína','old31()'));if(pane20===4)s+=studio20();
-if(pane20===2)s+=row(btn('♫ Nahrávky','box18.showModal()')+btn(auto18?'Hlas ✓':'Zapnúť hlas','toggle19()',auto18))+range('volume','Efekty',true)+voiceUI()+range('react','Citlivosť výrazu',true)+range('fade','Rýchlosť upokojenia',true)+'<small>Stlač medzerník alebo pohni telefónom. Ťahaním postavy ovládaš pohyb priamo.</small>';if(pane20===1&&frames.length>1)s+=row(btn(playing?'■ Zastaviť':'▶ Moja animácia','toggleLoop()',playing));if(pane20===3){s+=range('sensitivity','Citlivosť mobilu',true)+range('drive','Sila pohybu tela',true)+range('link','Prepojenie tela',true)+range('dragging','Sila potiahnutia',true)+'<hr>';s+='<div class=grid>'+['Manuálne','Náhodne','Zvislo','Do strán','Výskoky','Krok'].map((m,i)=>btn(m,'drive('+i+')',mode===i)).join('')+'</div>';
+if(pane20===2)s+=range('sync32','Šuchot pri pohybe',true)+row(btn('♫ Nahrávky','box18.showModal()')+btn(auto18?'Hlas ✓':'Zapnúť hlas','toggle19()',auto18))+range('volume','Efekty',true)+voiceUI()+range('react','Citlivosť výrazu',true)+range('fade','Rýchlosť upokojenia',true)+'<small>Stlač medzerník alebo pohni telefónom. Ťahaním postavy ovládaš pohyb priamo.</small>';if(pane20===1&&frames.length>1)s+=row(btn(playing?'■ Zastaviť':'▶ Moja animácia','toggleLoop()',playing));if(pane20===3){s+=range('sensitivity','Citlivosť mobilu',true)+range('drive','Sila pohybu tela',true)+range('link','Prepojenie tela',true)+range('dragging','Sila potiahnutia',true)+'<hr>';s+='<div class=grid>'+['Manuálne','Náhodne','Zvislo','Do strán','Výskoky','Krok'].map((m,i)=>btn(m,'drive('+i+')',mode===i)).join('')+'</div>';
 s+='<label>Odozva dotyku</label>';for(const [k,l] of Object.entries({touch:'Citlivosť dotyku',returnSpeed:'Rýchlosť návratu',friction:'Tlmenie po pustení',locks:'Vlasy'}))s+=range(k,l,true);s+='<hr>';for(let [k,l] of Object.entries({power:'Sila impulzu',swing:'Pohyb končatín',speed:'Frekvencia',mass:'Hmotnosť',spring:'Tuhosť pružín',damp:'Tlmenie',time:'Rýchlosť času'}))s+=range(k,l,true,k==='time'?10:0);
 s+='<label>Odozva pohybu <strong>V25</strong></label><canvas id=graph width=320 height=50></canvas><hr>'+row(btn('Reset','Object.assign(cfg,defaults);drive(0)'))}
 }
 $('panel').innerHTML=s;portraits();populate();drawLooks();if(tab===6&&!live&&!story)drawStrip();historyState();fillSliders();$('sound').className=soundOn?'on':'';$('sound').textContent=soundOn?'♪':'×♪';cards();
 }
-function pauseSim(){paused=!paused;if(paused){stop19();contacts.clear();drag=null;pinch=0;}ui()}
+function pauseSim(){paused=!paused;if(paused){calibrate();stop19();contacts.clear();drag=null;pinch=0;}ui()}
 function pose(i){Object.assign(p,joints,[{},{arm0:12,arm1:12,bend0:-9,bend1:-9},{arm0:131,arm1:40,bend0:45,leg0:17,knee0:33},{arm1:87,bend1:88},{arm0:90,arm1:90,bend0:0,bend1:0},{arm0:15,bend0:-18,leg1:8,knee1:48,front0:48}][i]);ui()}
 function mirror(){for(let k of ['lift','arm','bend','front','leg','knee'])p[k+(1-side)]=p[k+side];ui()}
 function impulse(){if(lab29.run)return;if(!live&&!story)start(true);if(paused){paused=false;ui()}strike(1)}
 function strike(v){
  if(paused||replay)return;
- kick(v);active19();fx(true);feel(.086*v);
+ kick(v);pulse32(v);active19();fx(true);feel(.086*v);
  if(!gaming||!round||round.done||round.n>=16)return;
  let t=round.time,dt=t-round.targets[round.n];
  if(t-round.last<.175)return;round.last=t;
@@ -5066,7 +5148,7 @@ function tickGame(dt){
 $('lane').onpointerdown=e=>{e.preventDefault();impulse()};
 $('game').onclick=()=>{start(true,true)};
 
-$('edit').onclick=()=>{if(tab===2)tab=0;start(false)};$('sim').onclick=()=>start(true);$('save').onclick=()=>{try{localStorage.noxAtelier31=JSON.stringify({people:people,idx,cfg,night,soundOn,scene,speed,roomColor,yaw,profile,deck});say('✓ Zmeny uložené')}catch{say('Prehliadač blokuje ukladanie')}};
+$('edit').onclick=()=>{if(tab===2)tab=0;start(false)};$('sim').onclick=()=>start(true);$('save').onclick=()=>{try{localStorage.noxAtelier32=JSON.stringify({people:people,idx,cfg,night,soundOn,scene,speed,roomColor,yaw,profile,deck});say('✓ Zmeny uložené')}catch{say('Prehliadač blokuje ukladanie')}};
 function turn(y){if(lab29.run)y=0;yaw=(y%360+360)%360;$('angle').value=yaw;$('angle').style.setProperty('--fill',yaw/3.6+'%');$('deg').textContent=Math.round(yaw)+'°'}
 function rotate(v){spin=v;$('auto').className=v?'on':''}
 $('angle').oninput=e=>{rotate(false);turn(+e.target.value)};$('auto').onclick=()=>rotate(!spin);$('left').onclick=()=>turn(yaw-45);$('right').onclick=()=>turn(yaw+45);
@@ -5088,10 +5170,10 @@ let pinch=0;
 view.onpointerdown=e=>{if(changing)return;if(replay){end20();ui()}
  const rect=view.getBoundingClientRect(),x=e.clientX-rect.left,y=e.clientY-rect.top,id=freeCam?0:neutralHit(x,y);
  rotate(false);view.setPointerCapture(e.pointerId);if(!live&&!story&&tab===4&&grabPose)stopLoop();
- let c={id,brush:sweepMode&&!!id,x,y,x0:x,y0:y,dx:0,dy:0,angle:yaw,pitch31,pan,start:{...p},pose:!live&&tab===4&&grabPose&&id>=8&&id<=11};
+ let c={id,born32:performance.now(),moved32:false,brush:sweepMode&&!!id,x,y,x0:x,y0:y,dx:0,dy:0,angle:yaw,pitch31,pan,start:{...p},pose:!live&&tab===4&&grabPose&&id>=8&&id<=11};
  contacts.set(e.pointerId,c);drag=c;
- if(contacts.size===2&&[...contacts.values()].some(t=>!t.id)){pinch=Math.max(2,pair())/scale;for(let t of contacts.values())t.id=0;return}
- if(id&&!c.pose&&(!live||!paused)){active19();tapRegion(id,0,-14)}
+ if(contacts.size>1)for(let q of contacts.values())q.moved32=true; if(contacts.size===2&&[...contacts.values()].some(t=>!t.id)){pinch=Math.max(2,pair())/scale;for(let t of contacts.values())t.id=0;return}
+ if(id&&!c.pose&&(!live||!paused)){pulse32(.46);active19();tapRegion(id,0,-14)}
 };
 view.onpointermove=e=>{
  let c=contacts.get(e.pointerId);if(!c){hoverMove(e);return}
@@ -5121,10 +5203,11 @@ set('arm',armAngle/rad-c.start['arm'+i],0,155);set('bend',flex/rad-c.start['bend
  else{set('leg',dir*c.dx*.63,0,35);set('knee',-c.dy*1.25,0,80);if(bed())set('lift',-c.dy*1.25,0,80)}
  c.dx=c.dy=0;return
  }
- if(!c.id){turn(c.angle+(c.x-c.x0)*.82);if(use31()&&scale===1)pitchSet31(c.pitch31+(c.y-c.y0)*.24);if(scale>1)pan=cl(c.pan+(lateral()?c.dx:c.dy),-130,130)}
+ if(!c.id){if(Math.hypot(c.x-c.x0,c.y-c.y0)<8&&!c.moved32)return;c.moved32=true;turn(c.angle+(c.x-c.x0)*.82);if(use31()&&scale===1)pitchSet31(c.pitch31+(c.y-c.y0)*.24);if(scale>1)pan=cl(c.pan+(lateral()?c.dx:c.dy),-130,130)}
 };
 function drop(e){
  let c=contacts.get(e.pointerId);if(!c)return;
+ if(!c.id&&!c.moved32&&!pinch&&live&&!gaming&&!paused&&!freeCam&&e.type==='pointerup'&&performance.now()-c.born32<420)side32(c.x,c.y);
  if(c.id&&!c.brush&&!c.pose&&(!live||!paused)){let n=parts[c.id];if(Math.hypot(c.dx,c.dy)<2)n.v=-cfg.touch*1.8;if(Math.hypot(c.dx,c.dy)>=2){let f=cl(1-(performance.now()-(c.tm||0))/120,0,1);n.u=cl((c.vx||0)*f,-95,95);n.v=cl((c.vy||0)*f,-95,95)}if(Math.abs(c.dx)+Math.abs(c.dy)>5)fx(true)}
  contacts.delete(e.pointerId);if(pinch){pinch=0;contacts.clear()}if(!contacts.size)drag=null;if(c.pose)remember()
 }
@@ -5155,7 +5238,7 @@ function apply(v){if(lab29.run)challenge29();lab29.cut=false;end20();clearFeel()
 stopLoop();let obj=JSON.parse(v);people=obj.people.map((b,i)=>({...baseData[i],...b,look23:b.look23??0}));idx=obj.idx;p=people[idx];frames=p.frames;selected=-1;progress=0;Object.assign(cfg,obj.cfg);roomColor=obj.roomColor??0;scene=obj.scene===4?0:obj.scene;night=scene===1;speed=obj.speed;reset();hangar();ui();memo=state()
 }
 function historyMove(forward){let src=forward?ahead:back;if(!src.length)return;(forward?back:ahead).push(memo);apply(src.pop());historyState()}
-function backup(){download(new Blob([state()],{type:'application/json'}),'NOX-Atelier-31.json')}
+function backup(){download(new Blob([state()],{type:'application/json'}),'NOX-Atelier-32.json')}
 loadFile.onchange=async()=>{
 try{
 let file=loadFile.files[0];if(!file||file.size>150000)throw Error();
@@ -5174,10 +5257,10 @@ for(let i=0;i<4;i++){
  for(let frame of b.frames)for(let k of keys)if(!valid(frame[k],-120,155))throw Error();
  data.people[i]=Object.fromEntries(Object.keys(baseData[i]).filter(k=>k!=='before').map(k=>[k,b[k]]));
 }
-data.roomColor??=0;if(![0,1,2].includes(data.roomColor))throw Error();for(let k of ['support','inertia','wind29','hover','local','fabricMotion','react','fade','voiceVol','period','tempo','link','drive','dragging'])data.cfg[k]??=defaults[k];if(!valid(data.speed,.25,3)||Object.keys(defaults).some(k=>!valid(data.cfg[k])))throw Error();
+data.roomColor??=0;if(![0,1,2].includes(data.roomColor))throw Error();for(let k of ['tap32','sync32','support','inertia','wind29','hover','local','fabricMotion','react','fade','voiceVol','period','tempo','link','drive','dragging'])data.cfg[k]??=defaults[k];if(!valid(data.speed,.25,3)||Object.keys(defaults).some(k=>!valid(data.cfg[k])))throw Error();
 data.cfg=Object.fromEntries(Object.keys(defaults).map(k=>[k,data.cfg[k]]));
 let old=state();apply(JSON.stringify(data));back.push(old);ahead.length=0;historyState();say('Import hotový • Ulož pre ďalšie spustenie')
-}catch{say('Nepodarilo sa načítať súbor NOX 31')}finally{loadFile.value=''}
+}catch{say('Nepodarilo sa načítať súbor NOX 32')}finally{loadFile.value=''}
 };
 function stopLoop(){playing=false}
 function capturePose(){return {...Object.fromEntries(keys.map(k=>[k,p[k]])),yaw,expression:p.expression}}
@@ -5290,20 +5373,56 @@ function details24(){let e=document.querySelector('.tailor24'),a=$('panel');if(e
 function extra24(n){
  let s='',pal=['#f1bc72','#c5f3fa','#ce6a92','#b33758','#92c49a','#382856','#f0e2d4'];
  if(n===0)s=optsRow24('braid24','Viazanie vlasov',['Voľné','Dva drdoly','Vysoký cop','Dva copy'])+range('fringe24','Dĺžka ofiny')+range('curl24','Hustota vĺn')+range('dye24','Prechod farby')+colors('Konce vlasov','ends24',pal);
- if(n===1)s=range('armLen','Dĺžka rúk')+range('armSize','Objem ramien')+range('calfSize','Objem lýtok')+range('footLen','Dĺžka chodidiel')+range('volume27','Plnosť hrudníka')+range('round27','Zaoblenie hrudníka')+range('curve27','Krivka bokov')+range('arch27','Prehnutie chrbta')+range('depth24','Profil hrudníka')+range('spacing24','Rozstup')+range('bustY','Výška hrudníka')+optsRow24('band24','Náramky',['Bez','Pravá','Ľavá','Obe'])+optsRow24('ankle24','Retiazka na členku',['Bez','Pravá','Ľavá','Obe'])+colors('Kov a kamene','jewel24',pal);
+ if(n===1)s=range('palm32','Veľkosť dlaní')+range('open32','Rozostup prstov')+range('curl32','Ohnutie prstov')+range('armLen','Dĺžka rúk')+range('armSize','Objem ramien')+range('calfSize','Objem lýtok')+range('footLen','Dĺžka chodidiel')+range('volume27','Plnosť hrudníka')+range('round27','Zaoblenie hrudníka')+range('curve27','Krivka bokov')+range('arch27','Prehnutie chrbta')+range('depth24','Profil hrudníka')+range('spacing24','Rozstup')+range('bustY','Výška hrudníka')+optsRow24('band24','Náramky',['Bez','Pravá','Ľavá','Obe'])+optsRow24('ankle24','Retiazka na členku',['Bez','Pravá','Ľavá','Obe'])+colors('Kov a kamene','jewel24',pal);
  if(n===3)s=row(btn(p.split24?'Dve farby očí ✓':'Dve farby očí','p.split24=!p.split24;ui()',p.split24)+btn('Detail tváre','camera(1)'))+(p.split24?colors('Ľavé oko','eye24',eyes):'')+range('tilt24','Sklon očí')+range('lash24','Mihalnice')+range('brow24','Oblúk obočia')+range('chin24','Dĺžka brady')+optsRow24('mark24','Znamienko',['Bez','Pod okom','Na líci','Pri perách'])+optsRow24('gem24','Náušnice',['Perly','Kvapky','Kruhy','Hviezdy'])+colors('Farba šperkov','jewel24',pal);
  if(n===2)s=range('neck24','Výstrih')+range('scale24','Veľkosť vzoru')+optsRow24('cut24','Rukávy',['Podľa strihu','Bez','Krátke','Dlhé'])+(p.bot23<6?range('skirt24','Dĺžka sukne')+range('flare24','Rozšírenie sukne'):'');
  if(!s)return '';
  return '<div class=tailor24><label>Detaily　✦</label>'+s+row(btn('Obnoviť detaily tejto karty','reset24('+n+')'))+'</div>'
 }
 function reset24(n){
- let keys=['braid24 fringe24 curl24 dye24 ends24 flow26 gloss26 part26 fly26','armLen armSize calfSize footLen volume27 round27 curve27 arch27 depth24 spacing24 bustY band24 ankle24 jewel24','neck24 scale24 cut24 skirt24 flare24','split24 eye24 tilt24 lash24 brow24 chin24 mark24 gem24 jewel24'][n].split(' ');
+ let keys=['braid24 fringe24 curl24 dye24 ends24 flow26 gloss26 part26 fly26','palm32 open32 curl32 armLen armSize calfSize footLen volume27 round27 curve27 arch27 depth24 spacing24 bustY band24 ankle24 jewel24','neck24 scale24 cut24 skirt24 flare24','split24 eye24 tilt24 lash24 brow24 chin24 mark24 gem24 jewel24'][n].split(' ');
  keys.forEach(k=>p[k]=opts24[k]);ui();remember()
+}
+
+const suits32=[
+ ['Koraly','#c42e54','#ffbc92',0,0],['Lagúna','#136682','#83f4db',1,1],['Polnoc','#30213e','#ecbf79',0,3],['Sakura','#cb6593','#ffe6f4',0,2],
+ ['Riviera','#283c80','#fff4da',1,1],['Smäd po lete','#048e95','#fae866',0,0],['Perla','#efe3d5','#653655',1,3],['Šport','#252238','#fe616a',0,1],
+ ['Malina','#821b52','#ff89a1',0,2],['Úsvit','#f46c47','#fff2ab',1,0],['Oceán','#27315f','#68d8f6',1,2],['Limetka','#558348','#dfff9c',0,3]
+];
+function suit32(i){let [_,fabric,edge,one,pattern]=suits32[i];return {fabric,edge,one,pattern,cut32:i,swim:true,bare:false,look23:0,outfit:8,cap:0,uniform22:0,noTop:false,noBottom:false,noFeet:false,noAcc:false,attire:0}}
+function dress32(i){stopDemo();changing=null;Object.assign(p,suit32(i));ui();remember();effect15(0)}
+function swimUI32(){return '<div class=looks23>'+suits32.map(([name],i)=>btn('<canvas width=204 height=288 data-swim="'+i+'"></canvas><span>'+name+'</span>','dress32('+i+')',p.swim&&p.cut32===i)).join('')+'</div>'+colors('Látka','fabric',cloth)+colors('Lem','edge',hairs)+pick(['Hladké','Pásy','Bodky','Stred'],'p.pattern')}
+function cam32(t){
+ let i=demo-18,f=1-C(Math.min(1,t/1.1)*pi/2),q=S(t*2.35),v=S(t*4.7),ease=x=>cl(x,0,1)**2*(3-2*cl(x,0,1));
+ if(i===0){
+ let u=t%14,l=ease((u-1)/2.4)-ease((u-10)/2),r=ease((u-4)/2.5)-ease((u-8)/2);
+ turn(17*q+360*ease((u-5)/4));
+ p.arm0=p.arm1=28+103*l;p.bend0=p.bend1=-68+93*l;p.front0=p.front1=30*l;
+ p.leg0=8;p.knee1=12+9*q;
+ }else if(i===1){
+ turn(12*q);p.arm0=p.arm1=24+3*v;p.bend0=p.bend1=-100+6*q;p.front0=p.front1=39+4*v;
+ }else if(i===2){
+ turn(180+24*q);p.arm0=38;p.arm1=49+9*q;p.bend0=-85;p.bend1=-86;p.front0=p.front1=-48;p.leg1=8;p.knee1=15+10*v
+ }else{
+ turn(32*q+180*(1-C(t*.65))*.5);p.arm0=62+48*q;p.arm1=62-48*q;p.bend0=p.bend1=18*v;p.knee0=14+12*q;p.knee1=14-12*q;p.leg0=p.leg1=9
+ }
+ let beat=Math.floor(t*4.7/pi);
+ if(beat!==camBeat32){camBeat32=beat;pulse32(.58);rustle32(.65);active19()}
+}
+let camBeat32=-1;
+function stage32(b,u){
+ 
+ if(u<2.8||u>11.8)return b;
+ let k={...b};
+ if(u<4.2||u>10.4)Object.assign(k,{look23:1,noAcc:true,noFeet:true,noTop:true,swim:false,bare:false,bot23:2});
+ else if(u<6||u>8.6)Object.assign(k,suit32(b.cut32%12));
+ else Object.assign(k,{bare:true,swim:false});
+ return k
 }
 
 function closet23(){
  let s=outfit24()+'<div class=atelier23>'+row(['Kolekcie','Kombinuj','★ Moje','Pôvodné'].map((l,i)=>btn(l,'mode23='+i+';ui()',mode23===i)).join(''))+'</div>';
- if(mode23===3)return s+'<div class=wardrobe>'+wardrobe17.map((o,i)=>btn('<canvas width=204 height=288 data-look='+i+'></canvas><span>'+o[0]+'<small>'+o[1]+'</small></span>','changeOutfit('+i+')',!p.look23&&!p.bare&&p.outfit===i)).join('')+'</div>'+(p.swim?pick(['Bikiny','Vcelku'],'p.one')+pick(['Hladké','Pásy','Bodky','Stred'],'p.pattern')+colors('Plavky','fabric',cloth)+colors('Lem','edge',hairs):colors('Odev','suit',cloth)+colors('Doplnky','trim',hairs)+pick(['Sukňa','Nohavice','Blúzka'],'p.cut'));
+ s+=row(btn('☀ Plavky · 12','mode23=4;ui()',mode23===4));if(mode23===4)return s+swimUI32();if(mode23===3)return s+'<div class=wardrobe>'+wardrobe17.map((o,i)=>btn('<canvas width=204 height=288 data-look='+i+'></canvas><span>'+o[0]+'<small>'+o[1]+'</small></span>','changeOutfit('+i+')',!p.look23&&!p.bare&&p.outfit===i)).join('')+'</div>'+(p.swim?pick(['Bikiny','Vcelku'],'p.one')+pick(['Hladké','Pásy','Bodky','Stred'],'p.pattern')+colors('Plavky','fabric',cloth)+colors('Lem','edge',hairs):colors('Odev','suit',cloth)+colors('Doplnky','trim',hairs)+pick(['Sukňa','Nohavice','Blúzka'],'p.cut'));
  if(mode23===1){
  if(!p.look23)s+=row(btn('Aktivovať vlastné diely','dress23('+group23*8+')'));
  for(let [key,label,arr] of [['top23','Vrch',tops23],['bot23','Spodný diel',bots23],['print23','Vzor',prints23],['shoe23','Obuv',feet23],['acc23','Doplnok',accs23]]){
@@ -5318,9 +5437,9 @@ function closet23(){
  return s+(ids.length?'<div class=looks23>'+ids.map(i=>btn('<canvas data-set="'+i+'" width=204 height=288></canvas><span>'+lines23[Math.floor(i/8)][0]+' '+(1+i%8)+'</span>','dress23('+i+')',p.look23===i+1&&!p.bare)).join('')+'</div>':'<small>Vyber súpravu v kolekciách a ulož ju hviezdičkou.</small>')
 }
 function drawLooks(){
-let list=document.querySelectorAll('[data-look],[data-set]');if(!list.length)return;
+let list=document.querySelectorAll('[data-look],[data-set],[data-swim]');if(!list.length)return;
 let z=zones.slice(),h=handMarks.slice(),y=yaw;yaw=0;
-for(let el of list){let i=+el.dataset.look;let o=sets23[+el.dataset.set];if(!o){let [name,desc,suit,attire,cut,swim,cap]=wardrobe17[i];o={look23:0,uniform22:0,outfit:i,attire,cut,swim,cap,suit,fabric:suit,one:1,goth:i===1}}
+for(let el of list){let i=+el.dataset.look;let o=el.hasAttribute("data-swim")?suit32(+el.dataset.swim):sets23[+el.dataset.set];if(!o){let [name,desc,suit,attire,cut,swim,cap]=wardrobe17[i];o={look23:0,uniform22:0,outfit:i,attire,cut,swim,cap,suit,fabric:suit,one:1,goth:i===1}}
 draw(el,{...p,bare:false,noTop:false,noBottom:false,noFeet:false,noAcc:false,cut24:0,neck24:50,skirt24:50,flare24:50,scale24:50,...joints,arm0:14,arm1:14,bend0:-10,bend1:-10,...o})}
 zones.set(z);handMarks=h;yaw=y}
 function changeOutfit(i){stopDemo();changing={i,t:0,done:false}}
@@ -5330,10 +5449,10 @@ function neutralHit(x,y){let id=pickPart(x,y);return id}
 function tapRegion(id,x,y){if(paused||!id)return;let n=parts[id];n.u+=cl(x*cfg.touch*.04,-55,55);n.v+=cl(y*cfg.touch*.04,-55,55);if(id===8||id===9||id===6||id===7||id===13){flash=.22;heat=.08;cool=.15}}
 function hoverMove(e){if(!hoverEnabled||e.pointerType!=='mouse'||freeCam||paused||changing)return;let r=view.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,id=neutralHit(x,y),now=performance.now();if(id>=2&&id!==12&&now-hoverLast>95&&(id!==hoverZone||Math.hypot(x-hoverX,y-hoverY)>2)){tapRegion(id,cl((x-hoverX)*.8,-12,12)*cfg.hover/50,cl((y-hoverY)*.8,-12,12)*cfg.hover/50);hoverLast=now}hoverZone=id;hoverX=x;hoverY=y;view.style.cursor=id?'grab':'default'}
 function motionUI(){return '<div class=motion17>'+row(btn('Prejdenie', 'hoverEnabled=!hoverEnabled;ui()',hoverEnabled)+btn('Potiahnutie','sweepMode=false;ui()',!sweepMode)+btn('Štetec','sweepMode=true;ui()',sweepMode))+range('hover','Citlivosť kurzora',true)+range('local','Nezávislosť končatín',true)+range('fabricMotion','Pohyb látky',true)+'</div>'}
-const demos17=['Pozdrav','Preťahovanie','Chôdza','Otočka','Tanec','Oddych','Balet','Rozcvička','Švih','Pozdrav slnku','Pochod','Vlny','Disko','Mólo','Pirueta','Samba','Motýľ','Finále'];
-let demoFrom=null;function stopDemo(){if((demo===5||demo===9)&&demoFrom)p.expression=demoFrom.expression;demo=-1;demoTime=0;demoFrom=null}
-function playDemo(n){if(lab29.run)challenge29();lab29.cut=false;if(replay)end20();morph=null;if(demo===n){stopDemo();ui();return}stopDemo();let before={...p};if(bed()&&n!==5)switchRoom(0);if(n===5){enterPose(12);profile=true;turn(85)}else{Object.assign(p,joints);turn(0)}stopLoop();rotate(false);morph=null;demoFrom=before;autoPose=false;mode=0;demo=n;demoTime=0;paused=false;ui();effect15(0)}
-function demoUI(){return '<label>Animácie</label><div class=grid>'+demos17.map((n,i)=>btn(n,'playDemo('+i+')',demo===i)).join('')+'</div>'}
+const demos17=['Pozdrav','Preťahovanie','Chôdza','Otočka','Tanec','Oddych','Balet','Rozcvička','Švih','Pozdrav slnku','Pochod','Vlny','Disko','Mólo','Pirueta','Samba','Motýľ','Finále','Prehliadka','Ruky pri hrudi','Boky ku kamere','Voľný tanec'];
+let demoFrom=null;function stopDemo(){if(demo>=18&&demoFrom){for(let k of keys)p[k]=demoFrom[k];turn(demoFrom.yaw32);stop19()}if((demo===5||demo===9)&&demoFrom)p.expression=demoFrom.expression;demo=-1;demoTime=0;demoFrom=null}
+function playDemo(n){if(lab29.run)challenge29();lab29.cut=false;if(replay)end20();morph=null;if(demo===n){stopDemo();ui();return}stopDemo();let before={...p,yaw32:yaw};if(bed()&&n!==5)switchRoom(0);if(n===5){enterPose(12);profile=true;turn(85)}else{Object.assign(p,joints);turn(0)}stopLoop();rotate(false);morph=null;demoFrom=before;autoPose=false;mode=0;demo=n;demoTime=0;paused=false;ui();effect15(0)}
+function demoUI(){return '<label>Pred kamerou</label><div class=grid>'+demos17.slice(18).map((n,i)=>btn(n,'playDemo('+(18+i)+')',demo===18+i)).join('')+'</div>'+row([.5,1,1.5].map(x=>btn(x+'×','speed='+x+';ui()',speed===x)).join('')+btn('Stop','stopDemo();ui()'))+'<label>Animácie</label><div class=grid>'+demos17.slice(0,18).map((n,i)=>btn(n,'playDemo('+i+')',demo===i)).join('')+'</div>'}
 function studioTick(dt){if(changing){changing.t+=dt*2.35;if(!changing.done&&changing.t>.58){changing.done=true;applyOutfit(changing.i)}if(changing.t>1.1){changing=null;ui()}}
  if(paused||demo<0)return;demoTime+=dt*speed;let t=demoTime,w=S(t*2.4),q=(1+C(t*1.8))*.5;
  if(demo===0){p.arm1=100;p.bend1=60+w*24;p.arm0=18;p.bend0=-18}
@@ -5348,7 +5467,7 @@ function studioTick(dt){if(changing){changing.t+=dt*2.35;if(!changing.done&&chan
  if(demo===9){p.arm0=p.arm1=8+142*q;p.bend0=p.bend1=18*q;p.front0=p.front1=35*(1-q);p.expression=q>.72?5:0}
  if(demo===10){turn(34);for(let i=0;i<2;i++){let a=S(t*4+i*pi);p['arm'+i]=32+a*26;p['bend'+i]=-65;p['front'+i]=55;p['knee'+i]=54*Math.max(0,-a)}}
  if(demo===11){for(let i=0;i<2;i++){p['arm'+i]=84+38*S(t*2+i*2);p['bend'+i]=38*S(t*2+i*2-1.1);p['front'+i]=20*C(t*2+i*2);p['leg'+i]=9+6*S(t*2+i*pi)}}
- if(demo>=12){
+ if(demo>=18)cam32(t);else if(demo>=12){
  let v=S(4*t),a=(v+1)*.5,h=S(2*t),k=(1+h)*.5;
  for(let j=0;j<2;j++){
  let l=j?1:-1,z=j?a:1-a;
@@ -5405,22 +5524,23 @@ const box18=$('soundbox');
 function load18(i){index18=i;player18.src=clips18[i].src;player18.volume=gain18;player18.loop=loop18;player18.preload='metadata';paint18()}
 function play18(i=index18){if(i!==index18||!player18.src)load18(i);if(!soundOn){soundOn=true;ui()}quiet();player18.play().catch(e=>{if(e.name!=='AbortError')say('Zvuk spusti priamo v prehrávači')})}
 function paint18(){let ad=$('adaptive19');if(ad){ad.className=auto18?'on':'';ad.textContent=auto18?'♫ Hlas ✓':'♫ Zapnúť hlas'}let a=player18;$('track18').value=index18;$('toggle18').textContent=a.paused?'▶ Prehrať':'Ⅱ Pauza';$('auto18').className=auto18?'on':'';$('loop18').className=loop18?'on':'';$('sync18').className=face18?'on':'';$('mixer18').textContent=a.paused?'♫ Zvuky':'♫ Stop';$('auto18').textContent=auto18?'Pohyb ✓':'Pri pohybe'}
-function audioTick18(dt){
- if(auto18&&phase19>=0&&!player18.paused){let fade=Math.min(1,player18.currentTime/.14,last19===-Infinity?1:cl((1300-performance.now()+last19)/280,0,1));player18.volume=gain18*fade}
+function audioTick18(dt){sync32(dt);
+ if(auto18&&phase19>=0&&!player18.paused){let fade=Math.min(1,player18.currentTime/.14,last19===-Infinity?1:cl((1300-performance.now()+last19)/280,0,1));player18.volume=gain18*fade*(.36+.64*energy32)}
  else if(player18.volume!==gain18)player18.volume=gain18;let a=player18,z=clips18[index18],v=!a.paused&&face18?z.env[Math.floor(a.currentTime*25)]||0:0;level18+=(v/100-level18)*(1-Math.exp(-dt*21));if(box18.open){$('scrub18').value=a.currentTime/(a.duration||1)*1000;$('time18').textContent=a.currentTime.toFixed(1)+' / '+z.seconds+' s';$('level18').value=level18}}
 let last19=-Infinity,first19=0,streak19=0,emotion19=0,phase19=-1;
 function stop19(){
- if(phase19>=0){player18.pause();player18.loop=loop18}
+ if(phase19>=0){player18.playbackRate=1;player18.pause();player18.loop=loop18}
  phase19=-1;last19=-Infinity;streak19=0;
  let el=$('heat');el.textContent=''
 }
 function active19(){
- if(!live||paused||replay||gaming||document.hidden||box18.open)return;
+ if((!live&&demo<18)||paused||replay||gaming||document.hidden||box18.open)return;
  let t=performance.now();
  if(t-last19>1300){stop19();first19=t}
  last19=t;streak19=Math.min(30,(t-first19)*.001);
- if(!auto18||!soundOn)return;
- let stage=streak19>=30?3:streak19>=16?2:streak19>=2.7?1:0;
+ if(!auto18||!soundOn||!clips18[0].src)return;
+ let stage=streak19>=30?3:energy32>.82&&tempo32>1.08||streak19>=16?2:energy32>.48||streak19>=2.7?1:0;
+ if(phase19>=0&&!player18.paused&&!player18.ended&&player18.currentTime<1.6)return;
  if(stage!==phase19||player18.ended){
  phase19=stage;let i=[0,3,2,1][stage];if(i!==index18)load18(i);player18.volume=0;
  player18.loop=stage===3;player18.currentTime=0;play18()
@@ -5641,7 +5761,7 @@ try{let v=JSON.parse(localStorage.stars25);if(Array.isArray(v)&&v.length===3&&v.
 function next25(){level=(level+1)%3;begin()}
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&live&&!paused&&!home25.open)pauseSim()})
 
-new ResizeObserver(resize).observe($('space'));resize();ui();remember();;try{turn(JSON.parse(localStorage.noxAtelier31||localStorage.noxAtelier30||localStorage.noxAtelier29||localStorage.noxAtelier28||localStorage.noxAtelier27||localStorage.noxAtelier26||localStorage.noxAtelier25||localStorage.noxAtelier24||localStorage.noxAtelier23||localStorage.noxAir22||localStorage.noxAir21||localStorage.noxPulse20||localStorage.noxPulse19||localStorage.noxStudio18||localStorage.noxMotion17).yaw||0)}catch{}
+new ResizeObserver(resize).observe($('space'));resize();ui();remember();;try{turn(JSON.parse(localStorage.noxAtelier32||localStorage.noxAtelier31||localStorage.noxAtelier30||localStorage.noxAtelier29||localStorage.noxAtelier28||localStorage.noxAtelier27||localStorage.noxAtelier26||localStorage.noxAtelier25||localStorage.noxAtelier24||localStorage.noxAtelier23||localStorage.noxAir22||localStorage.noxAir21||localStorage.noxPulse20||localStorage.noxPulse19||localStorage.noxStudio18||localStorage.noxMotion17).yaw||0)}catch{}
 let last=performance.now(),acc=0,historyV=new Float32Array(160),lastGraph=0;start(false);lobby25();
 function frame(now){if(door30.open||home25.open||document.hidden){last=now;requestAnimationFrame(frame);return}
 if(now-last<14||(!live&&!spin&&!drag&&!playing&&demo<0&&!changing&&now-last<30)){requestAnimationFrame(frame);return}let realDt26=Math.min(.2,Math.max(0,(now-last)/1000)),dt=Math.min(.05,realDt26);last=now;if(spin)turn(yaw+dt*38);update15(dt);studioTick(dt);time28(dt);audioTick18(dt);
